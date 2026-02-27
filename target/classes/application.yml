@@ -1,0 +1,74 @@
+spring:
+  application:
+    name: forms-orchestration-service
+  jpa:
+    hibernate:
+      ddl-auto: none
+
+server:
+  port: 8094
+  servlet:
+    context-path: /
+
+# Service URLs - configure based on your deployment
+services:
+  form-metadata-acquirer:
+    url: http://localhost:8081
+  rules-service-provider:
+    url: http://localhost:8091
+  field-planner-service:
+    url: http://localhost:8082
+  field-acquirer-service:
+    url: http://localhost:8084
+  ecs-client-api:
+    url: http://localhost:8093
+  generic-mapper:
+    url: http://localhost:8089
+
+# External service configurations for applicable forms orchestration
+generic-mapper:
+  service:
+    url: http://localhost:8089
+
+form-metadata-acquirer:
+  service:
+    url: http://localhost:8081
+
+field-acquirer:
+  service:
+    url: http://localhost:8084
+
+rule-engine-api:
+  url: http://localhost:8088
+
+# Apache Camel Configuration
+camel:
+  springboot:
+    name: FormsOrchestrationContext
+    registry-bean-bind-header-filter-strategy: true
+  
+  # Optional: Enable Camel metrics
+  metrics:
+    enabled: true
+
+# Logging Configuration
+logging:
+  level:
+    root: INFO
+    com.forms.orchestration: DEBUG
+    org.apache.camel: INFO
+    org.springframework.web: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+  file:
+    name: logs/forms-orchestration-service.log
+    max-size: 10MB
+    max-history: 7
+
+# HTTP Client Configuration
+http:
+  client:
+    connectTimeout: 10000
+    readTimeout: 1800000
+    retries: 3

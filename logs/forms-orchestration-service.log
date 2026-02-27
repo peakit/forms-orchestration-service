@@ -1,0 +1,14 @@
+2026-02-13 12:46:30 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-13 12:46:30 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-02-13 12:46:30 [SpringApplicationShutdownHook] INFO  o.a.c.i.engine.AbstractCamelContext - Apache Camel 4.4.0 (camel-1) is shutting down (timeout:45s)
+2026-02-13 12:46:30 [SpringApplicationShutdownHook] INFO  o.a.c.i.engine.AbstractCamelContext - Routes stopped (stopped:9)
+2026-02-13 12:46:30 [SpringApplicationShutdownHook] INFO  o.a.c.i.engine.AbstractCamelContext -     Stopped rulesEvaluationRoute (direct://evaluateApplicableForms)
+2026-02-13 12:46:30 [SpringApplicationShutdownHook] INFO  o.a.c.i.engine.AbstractCamelContext -     Stopped formOrchestrationRoute (direct://orchestrateFormProcessing)
+2026-02-13 12:46:30 [SpringApplicationShutdownHook] INFO  o.a.c.i.engine.AbstractCamelContext -     Stopped fetchAvailableFormsRoute (direct://fetchAvailableForms)
+2026-02-13 12:46:30 [SpringApplicationShutdownHook] INFO  o.a.c.i.engine.AbstractCamelContext -     Stopped fieldPlanningRoute (direct://planFields)
+2026-02-13 12:46:30 [SpringApplicationShutdownHook] INFO  o.a.c.i.engine.AbstractCamelContext -     Stopped fieldAcquisitionRoute (direct://acquireFieldData)
+2026-02-13 12:46:30 [SpringApplicationShutdownHook] INFO  o.a.c.i.engine.AbstractCamelContext -     Stopped ecsPayloadRoute (direct://buildEcsPayload)
+2026-02-13 12:46:30 [SpringApplicationShutdownHook] INFO  o.a.c.i.engine.AbstractCamelContext -     Stopped ecsIntegrationRoute (direct://submitToEcs)
+2026-02-13 12:46:30 [SpringApplicationShutdownHook] INFO  o.a.c.i.engine.AbstractCamelContext -     Stopped customerPolicyDataRoute (direct://fetchCustomerPolicyData)
+2026-02-13 12:46:30 [SpringApplicationShutdownHook] INFO  o.a.c.i.engine.AbstractCamelContext -     Stopped applicableFormsRoute (direct://getApplicableForms)
+2026-02-13 12:46:30 [SpringApplicationShutdownHook] INFO  o.a.c.i.engine.AbstractCamelContext - Apache Camel 4.4.0 (camel-1) shutdown in 125ms (uptime:23h17m)
